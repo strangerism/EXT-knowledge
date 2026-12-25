@@ -14,13 +14,18 @@
     {
       "kind": "needs",
       "mod": "mcm",
-      "status": "draft",
+      "status": "confirmed",
       "why": "Dynahud reads its settings from MCM. Without MCM, the game stops when a game is loaded.",
       "basis": [
         {
           "how": "crash",
           "date": "2026-12-25",
           "text": "Two logs of 2026-12-18 and 2026-12-24: z_mini_map_toggle_mp.script stops because ui_mcm does not exist."
+        },
+        {
+          "how": "played",
+          "date": "2026-12-25",
+          "text": "Started the game with Dynahud, without MCM and with it. It only works with MCM."
         }
       ]
     }
