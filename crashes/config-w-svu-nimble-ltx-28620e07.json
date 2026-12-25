@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "id": "config-w-svu-nimble-ltx-28620e07",
+  "status": "draft",
+  "pattern": {
+    "kind": "config",
+    "file": "w_svu_nimble.ltx",
+    "files": [
+      "w_svu.ltx",
+      "w_svu_nimble.ltx"
+    ],
+    "name": "wpn_svu_nimble",
+    "message": "Duplicate section 'wpn_svu_nimble' wasn't marked as an override."
+  },
+  "trace": [],
+  "relation": "needs",
+  "explanation": "GIMP (GAMMA Immaculate Munitions Pack) adds the Nimble SVU in its own w_svu_nimble.ltx. The w_svu.ltx of G.A.M.M.A. Weapon Pack and of EFT Reposition also contains it. In a working GAMMA, 3DSS for GAMMA replaces w_svu.ltx with a version without it. If 3DSS is missing, turned off, or overridden by another w_svu.ltx, the section exists twice and the game stops while starting.",
+  "remedy": "Turn on 3DSS for GAMMA, and make sure that its w_svu.ltx wins over every other mod's. If you do not want 3DSS, turn GIMP off as well.",
+  "evidence": {
+    "logs": [
+      "22be8be564d21a5ad6db8b8cf999fc7c0a5683db87839313b8945ba2c7488ca1"
+    ],
+    "lines": [],
+    "game": [],
+    "exes": [
+      "2026.12.13 MT-TEST"
+    ],
+    "platform": [
+      "windows"
+    ]
+  },
+  "basis": "Compared the files of an installed GAMMA on 2026-12-25 (GIMP 39): no duplicates with both mods, five duplicate SVU sections without 3DSS, none without both. Not tested in the game; the player's mod list is not known."
+}
