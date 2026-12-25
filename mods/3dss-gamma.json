@@ -32,6 +32,32 @@
           "text": "With 3DSS, no section exists twice. Without it, five sections do."
         }
       ]
+    },
+    {
+      "kind": "needs",
+      "mod": "lower-weapon-sprint-optimized",
+      "status": "draft",
+      "why": "It has a changed lower_weapon_sprint.script, but not the settings script that belongs to it. Without that, the script fails when the game loads it.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "lower_weapon_sprint.script reads lower_weapon_sprint_mcm.get_config in its first lines, without a check. Checked with version 5.06 as GAMMA installs it."
+        }
+      ]
+    },
+    {
+      "kind": "needs",
+      "mod": "mcm",
+      "status": "draft",
+      "why": "It looks up a key in MCM for the descriptions of some scopes. Without MCM, the game stops when such a description is shown.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "mark_switch_key_description.script calls ui_mcm.get for texts with 'press Mark Switch key', without checking that MCM is there. Its other scripts check when the game starts."
+        }
+      ]
     }
   ]
 }

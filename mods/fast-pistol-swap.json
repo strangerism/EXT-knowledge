@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "fast-pistol-swap",
+  "name": "Fast Pistol Swap",
+  "recognize": {
+    "pages": [
+      "https://github.com/verdatim25/fast-pistol-swap"
+    ],
+    "files": [
+      "gamedata/scripts/ver_fast_pistol_swap.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "needs",
+      "mod": "mcm",
+      "status": "draft",
+      "why": "It reads its settings from MCM. Without MCM, the game stops when a game is started.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "ver_fast_pistol_swap.script calls ui_mcm.get at the first update of the player, without checking that MCM is there."
+        }
+      ]
+    }
+  ]
+}

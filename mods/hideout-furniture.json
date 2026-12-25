@@ -10,5 +10,19 @@
       "gamedata/scripts/bind_hf_base.script"
     ]
   },
-  "facts": []
+  "facts": [
+    {
+      "kind": "needs",
+      "mod": "mcm",
+      "status": "draft",
+      "why": "It reads its settings from MCM. Without MCM, the game stops when furniture is placed.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "hf_placement_hud.script and placeable_furniture.script call ui_mcm while placing furniture, without checking that MCM is there. Other scripts of the mod do check."
+        }
+      ]
+    }
+  ]
 }

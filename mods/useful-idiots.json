@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "useful-idiots",
+  "name": "Useful Idiots",
+  "recognize": {
+    "pages": [
+      "https://www.moddb.com/mods/stalker-anomaly/addons/useful-idiots"
+    ],
+    "files": [
+      "gamedata/scripts/a_idiots_mdata.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "needs",
+      "mod": "mcm",
+      "status": "draft",
+      "why": "It reads its settings from MCM. Without MCM, the game stops when a game is loaded.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "a_idiots_mdata.script calls ui_mcm.get when a game is loaded, without checking that MCM is there."
+        }
+      ]
+    }
+  ]
+}

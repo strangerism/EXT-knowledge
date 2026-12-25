@@ -13,6 +13,19 @@
   "facts": [
     {
       "kind": "needs",
+      "mod": "pda-taskboard",
+      "status": "draft",
+      "why": "It replaces a script of the taskboard, which reads the taskboard's settings. Without the taskboard, that script fails when the game loads it.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "ui_pda_taskboard_tab.script uses pda_taskboard_mcm while it is loaded, without checking that it is there."
+        }
+      ]
+    },
+    {
+      "kind": "needs",
       "mod": "itheon-new-tasks",
       "status": "draft",
       "why": "It replaces some scripts of New Tasks, and these use others that only New Tasks has.",

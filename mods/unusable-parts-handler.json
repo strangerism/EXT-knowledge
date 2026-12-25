@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "id": "unusable-parts-handler",
+  "name": "Unusable Parts Handler",
+  "recognize": {
+    "pages": [],
+    "files": [
+      "gamedata/scripts/unusable_parts_handler.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "needs",
+      "mod": "sorting-plus",
+      "status": "draft",
+      "why": "It asks SortingPlus which parts are favorites or junk. Without it, the game stops when a part is checked.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "unusable_parts_handler.script calls zzz_rax_sortingplus_mcm with its default settings, without checking that it is there."
+        }
+      ]
+    }
+  ]
+}

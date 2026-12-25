@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "boomsticks-and-sharpsticks",
+  "name": "Boomsticks and Sharpsticks",
+  "recognize": {
+    "pages": [
+      "https://www.moddb.com/mods/stalker-anomaly/addons/boomsticks-and-sharpsticks"
+    ],
+    "files": [
+      "gamedata/meshes/dynamics/weapons/wpn_ak104_alfa/wpn_ak104_alfa_aim_low_hud.ogf"
+    ]
+  },
+  "facts": []
+}

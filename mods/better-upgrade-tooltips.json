@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "better-upgrade-tooltips",
+  "name": "Better Upgrade Tooltips",
+  "recognize": {
+    "pages": [
+      "https://github.com/verdatim25/better-upgrade-tooltips-for-stalker-gamma"
+    ],
+    "files": [
+      "gamedata/scripts/better_upgrade_tooltips.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "needs",
+      "mod": "mcm",
+      "status": "draft",
+      "why": "It reads its settings from MCM. Without MCM, the game stops when a game is started.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "better_upgrade_tooltips.script calls ui_mcm.get in on_game_start, without checking that MCM is there."
+        }
+      ]
+    }
+  ]
+}

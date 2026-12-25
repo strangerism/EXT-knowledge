@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "id": "craft-from-stashes",
+  "name": "Craft From Stashes",
+  "recognize": {
+    "pages": [
+      "https://github.com/tetrider/craft_from_stashes"
+    ],
+    "files": [
+      "gamedata/scripts/craft_from_stashes_mcm.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "needs",
+      "mod": "gamma-artefacts-reinvention",
+      "status": "draft",
+      "why": "It is made for GAMMA and changes the artefact melter, which only GAMMA has. Without it, the game stops when a game is started.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "zzzzzz_grok_artefacts_melter_nearby_stashes.script uses grok_artefacts_melter in on_game_start, without checking that it is there."
+        }
+      ]
+    },
+    {
+      "kind": "after",
+      "mod": "gamma-artefacts-reinvention",
+      "status": "draft",
+      "why": "Both have zz_ui_workshop_keep_crafting_window_open.script. If the one of GAMMA wins, crafting an artefact only from artefacts in stashes uses them up and gives nothing.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "The GAMMA version only creates the artefact if it found the condition of an ingredient, and does not know the ones taken from stashes. The version of this mod adds them."
+        }
+      ]
+    }
+  ]
+}

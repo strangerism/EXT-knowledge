@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "id": "scopes-extravaganza-2d",
+  "name": "Dots and Reticles Extravaganza (2D scopes)",
+  "recognize": {
+    "pages": [
+      "https://www.moddb.com/mods/stalker-anomaly/addons/dots-and-reticles-extravaganza"
+    ],
+    "files": [
+      "gamedata/configs/ui/scopes_16.xml",
+      "gamedata/textures/wpn/wpn_crosshair_g36s.dds"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "after",
+      "mod": "boomsticks-and-sharpsticks",
+      "status": "draft",
+      "why": "It replaces scope pictures of Boomsticks and Sharpsticks. If it loads first, most of its changes are lost.",
+      "basis": [
+        {
+          "how": "files",
+          "date": "2026-12-25",
+          "text": "20 of its 26 files are in both, and all 20 differ."
+        }
+      ]
+    }
+  ]
+}

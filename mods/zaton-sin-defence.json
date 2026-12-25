@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "id": "zaton-sin-defence",
+  "name": "Zaton SIN Defence",
+  "recognize": {
+    "pages": [],
+    "files": [
+      "gamedata/scripts/tasks_zaton_sin_defence.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "needs",
+      "mod": "itheon-new-tasks",
+      "status": "draft",
+      "why": "It uses a script of New Tasks. Without it, the game stops when a squad of the task is spawned.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "tasks_zaton_sin_defence.script calls a_tab_utils when it chooses a spawn point, without checking that it is there."
+        }
+      ]
+    }
+  ]
+}

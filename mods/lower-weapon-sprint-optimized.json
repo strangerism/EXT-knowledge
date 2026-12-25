@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "lower-weapon-sprint-optimized",
+  "name": "Lower Weapon Sprint Optimized",
+  "recognize": {
+    "pages": [
+      "https://www.moddb.com/mods/stalker-anomaly/addons/lower-weapon-sprint-optimized"
+    ],
+    "files": [
+      "gamedata/scripts/lower_weapon_sprint_mcm.script"
+    ]
+  },
+  "facts": []
+}

@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "id": "meat-spoiling-timer",
+  "name": "Meat Spoiling Timer in Tooltips",
+  "recognize": {
+    "pages": [],
+    "files": [
+      "gamedata/configs/text/eng/st_cxv_rotting_timer_tooltip.xml",
+      "gamedata/scripts/meat_spoiling.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "after",
+      "mod": "hideout-furniture-expansion",
+      "status": "draft",
+      "why": "It has a changed copy of meat_spoiling.script. If it loads first, that copy is not used, and the timer is missing.",
+      "basis": [
+        {
+          "how": "files",
+          "date": "2026-12-25",
+          "text": "meat_spoiling.script is its only script, and is in both."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "configurable-loot-condition",
+  "name": "MCM Configurable Loot Condition",
+  "recognize": {
+    "pages": [
+      "https://www.moddb.com/mods/stalker-anomaly/addons/mcm-configurable-loot-condition"
+    ],
+    "files": [
+      "gamedata/scripts/dph_loot_cond_weapon_mcm.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "needs",
+      "mod": "mcm",
+      "status": "draft",
+      "why": "It reads its settings from MCM. Without MCM, the game stops when the loot of a dead stalker is made.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "death_manager.script calls ui_mcm.get for the condition of weapons and outfits, without checking that MCM is there."
+        }
+      ]
+    }
+  ]
+}

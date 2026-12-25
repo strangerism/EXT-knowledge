@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "id": "remember-stove-slot",
+  "name": "Remember HFE's Stove Slot",
+  "recognize": {
+    "pages": [],
+    "files": [
+      "gamedata/scripts/zz_item_cooking_window_hfe.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "needs",
+      "mod": "hideout-furniture-expansion",
+      "status": "draft",
+      "why": "It changes the stove of Hideout Furniture Expansion. Without it, the script fails when the game loads it.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "zz_item_cooking_window_hfe.script uses ui_stove_furniture outside of any function, without checking that it is there."
+        }
+      ]
+    }
+  ]
+}

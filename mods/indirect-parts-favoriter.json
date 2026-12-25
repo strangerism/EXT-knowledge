@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "id": "indirect-parts-favoriter",
+  "name": "Indirect Parts Favoriter",
+  "recognize": {
+    "pages": [],
+    "files": [
+      "gamedata/scripts/indirect_parts_favoriter.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "needs",
+      "mod": "sorting-plus",
+      "status": "draft",
+      "why": "It marks parts as favorites in SortingPlus. Without it, the game stops when its menu is opened.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "indirect_parts_favoriter.script calls zzz_rax_sortingplus_mcm without checking that it is there."
+        }
+      ]
+    },
+    {
+      "kind": "needs",
+      "mod": "weapon-parts-overhaul",
+      "status": "draft",
+      "why": "Its menu is built with a script of Weapon Parts Overhaul. Without it, the game stops when the menu is opened.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "indirect_parts_favoriter.script calls utils_ui_custom, which of all mods in GAMMA only Weapon Parts Overhaul has, without checking that it is there."
+        }
+      ]
+    }
+  ]
+}

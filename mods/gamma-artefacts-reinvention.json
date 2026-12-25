@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "gamma-artefacts-reinvention",
+  "name": "G.A.M.M.A. Artefacts Reinvention",
+  "recognize": {
+    "pages": [],
+    "files": [
+      "gamedata/scripts/grok_artefacts_melter.script"
+    ]
+  },
+  "facts": []
+}

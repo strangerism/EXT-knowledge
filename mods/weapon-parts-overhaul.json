@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "weapon-parts-overhaul",
+  "name": "Weapon Parts Overhaul",
+  "recognize": {
+    "pages": [
+      "https://github.com/ahuyn/anomaly-wpo"
+    ],
+    "files": [
+      "gamedata/scripts/a_arti_jamming_mcm.script"
+    ]
+  },
+  "facts": []
+}

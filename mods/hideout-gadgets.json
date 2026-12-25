@@ -23,6 +23,19 @@
           "text": "Its scripts build on a class from bind_hf_base.script, which only Hideout Furniture has, without checking that it is there."
         }
       ]
+    },
+    {
+      "kind": "after",
+      "mod": "hideout-furniture",
+      "status": "draft",
+      "why": "It has an extended copy of weapon_showcase.script. If it loads first, its changes to the weapon displays are lost.",
+      "basis": [
+        {
+          "how": "files",
+          "date": "2026-12-25",
+          "text": "weapon_showcase.script is in both, and only the copy of this mod creates the displayed weapons again when a game is loaded."
+        }
+      ]
     }
   ]
 }

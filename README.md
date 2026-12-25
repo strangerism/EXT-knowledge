@@ -30,7 +30,7 @@ The mods belong to their authors. This repository contains facts about them, and
 
 A fact is only for things that break. Which mod *should* win when two change the same thing is often taste.
 
-`candidates/` has findings of a program that nobody has reviewed. EXT must not use them.
+`candidates/` has findings of a program, and what became of them. EXT must not use them.
 
 Check all entries with `node check.js`.
 
