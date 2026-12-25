@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "id": "custom-pda-taskboard",
+  "name": "Custom iTheon's PDA Taskboard",
+  "recognize": {
+    "pages": [
+      "https://www.moddb.com/mods/stalker-anomaly/addons/custom-itheons-pda-taskboard"
+    ],
+    "files": [
+      "gamedata/scripts/pda_taskboard.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "needs",
+      "mod": "pda-taskboard",
+      "status": "draft",
+      "why": "It is a new look for the taskboard and has only a part of its files.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "pda_taskboard.script uses pda_taskboard_mcm, which only the original has."
+        }
+      ]
+    },
+    {
+      "kind": "after",
+      "mod": "pda-taskboard",
+      "status": "draft",
+      "why": "It replaces files of the taskboard. If it loads first, its changes are lost.",
+      "basis": [
+        {
+          "how": "files",
+          "date": "2026-12-25",
+          "text": "Six files are in both, and differ."
+        }
+      ]
+    }
+  ]
+}

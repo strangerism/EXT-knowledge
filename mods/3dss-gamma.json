@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "id": "3dss-gamma",
+  "name": "3DSS for GAMMA",
+  "recognize": {
+    "pages": [
+      "https://www.moddb.com/mods/stalker-anomaly/addons/3d-shader-scopes-for-gamma"
+    ],
+    "files": [
+      "gamedata/scripts/z_3dss_shared.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "after",
+      "mod": "eft-reposition",
+      "when": [
+        "gimp"
+      ],
+      "status": "draft",
+      "why": "Both have w_svu.ltx. The one of EFT Reposition contains the Nimble SVU, which GIMP adds too. If it wins, the game stops while starting.",
+      "basis": [
+        {
+          "how": "crash",
+          "date": "2026-12-25",
+          "text": "One log shows this crash; the player's mod list is not known.",
+          "crash": "config-w-svu-nimble-ltx-28620e07"
+        },
+        {
+          "how": "files",
+          "date": "2026-12-25",
+          "text": "With 3DSS, no section exists twice. Without it, five sections do."
+        }
+      ]
+    }
+  ]
+}

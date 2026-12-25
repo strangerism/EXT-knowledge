@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "eft-reposition",
+  "name": "EFT Reposition",
+  "recognize": {
+    "pages": [
+      "https://www.moddb.com/mods/stalker-anomaly/addons/alternate-aim-sights-for-eft-reposition"
+    ],
+    "files": [
+      "gamedata/configs/items/weapons/w_aug_a3.ltx",
+      "gamedata/configs/items/weapons/w_svu.ltx"
+    ]
+  },
+  "facts": []
+}

@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "itheon-new-tasks",
+  "name": "iTheon's New Tasks",
+  "recognize": {
+    "pages": [
+      "https://github.com/ltheon/itheon-new-tasks-addon"
+    ],
+    "files": [
+      "gamedata/scripts/a_tab_utils.script"
+    ]
+  },
+  "facts": []
+}

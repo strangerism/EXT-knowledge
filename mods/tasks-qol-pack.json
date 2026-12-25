@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "id": "tasks-qol-pack",
+  "name": "Serious Tasks QoL Pack",
+  "recognize": {
+    "pages": [
+      "https://github.com/bence7661/serious_tasks_qol_pack"
+    ],
+    "files": [
+      "gamedata/scripts/blacklist_helper.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "needs",
+      "mod": "itheon-new-tasks",
+      "status": "draft",
+      "why": "It replaces some scripts of New Tasks, and these use others that only New Tasks has.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "tasks_nta_stash.script uses z_nta_stashes_utils without checking that it is there."
+        }
+      ]
+    },
+    {
+      "kind": "after",
+      "mod": "itheon-new-tasks",
+      "status": "draft",
+      "why": "Its scripts are edited copies of the ones in New Tasks. If it loads first, its changes are lost.",
+      "basis": [
+        {
+          "how": "files",
+          "date": "2026-12-25",
+          "text": "Four scripts are in both. The ones of the QoL Pack have nearly all lines of New Tasks, with edits."
+        }
+      ]
+    },
+    {
+      "kind": "after",
+      "mod": "pda-taskboard",
+      "status": "draft",
+      "why": "It has edited copies of the taskboard's files. If it loads first, its changes are lost.",
+      "basis": [
+        {
+          "how": "files",
+          "date": "2026-12-25",
+          "text": "ui_pda_taskboard_tab.script has 269 of the taskboard's 281 lines, and 72 more."
+        }
+      ]
+    }
+  ]
+}

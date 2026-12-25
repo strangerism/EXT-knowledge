@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "hd-glowsticks",
+  "name": "HD Glowsticks",
+  "recognize": {
+    "pages": [
+      "https://www.moddb.com/mods/stalker-anomaly/addons/glowsticks"
+    ],
+    "files": [
+      "gamedata/meshes/anomaly_weapons/hud_hands_animation/dev_hand_glowstick_hud_animation.omf"
+    ]
+  },
+  "facts": []
+}

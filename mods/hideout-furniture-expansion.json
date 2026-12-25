@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "hideout-furniture-expansion",
+  "name": "Hideout Furniture Expansion",
+  "recognize": {
+    "pages": [
+      "https://www.moddb.com/mods/stalker-anomaly/addons/hideout-furniture-expansion"
+    ],
+    "files": [
+      "gamedata/scripts/bind_table_fan.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "needs",
+      "mod": "hideout-furniture",
+      "status": "draft",
+      "why": "It adds furniture to Hideout Furniture.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "Its scripts build on a class from bind_hf_base.script, which only Hideout Furniture has, without checking that it is there."
+        }
+      ]
+    }
+  ]
+}

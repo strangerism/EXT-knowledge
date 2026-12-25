@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "glowsticks-reanimated",
+  "name": "Glowsticks Reanimated",
+  "recognize": {
+    "pages": [
+      "https://www.moddb.com/mods/stalker-anomaly/addons/glowstick-reanimated-v11"
+    ],
+    "files": [
+      "gamedata/configs/mod_system_liz_glowstick_reanimation.ltx"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "after",
+      "mod": "hd-glowsticks",
+      "status": "draft",
+      "why": "Its script and texts are extended copies of the ones in HD Glowsticks. If it loads first, its changes are lost.",
+      "basis": [
+        {
+          "how": "files",
+          "date": "2026-12-25",
+          "text": "zz_glowstick_mcm.script has 342 of the original's 362 lines, and 97 more."
+        }
+      ]
+    }
+  ]
+}

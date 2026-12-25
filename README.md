@@ -5,6 +5,27 @@ are fixed. It is meant for EXT, which does not read it yet.
 
 The name and the licence are not decided, so this repository is not published.
 
+## Mods
+
+`mods/` has one JSON file for each mod, with the facts about it.
+
+| Field | Meaning |
+|---|---|
+| `recognize.pages` | Web pages of the mod. Several mods can share a page |
+| `recognize.files` | Files that together identify the mod. All have to be there |
+| `facts[].kind` | `needs`, `after` (loads after, so its files win), `clashes`, or `works-with` |
+| `facts[].mod` | The other mod |
+| `facts[].when` | The fact only counts if these mods are there too |
+| `facts[].status` | `draft`, or `confirmed` after a test in the game |
+| `facts[].why` | What the player should know |
+| `facts[].basis` | How it was checked: `code`, `files`, `crash`, or `played` |
+
+A fact is only for things that break. Which mod *should* win when two change the same thing is often taste.
+
+`candidates/` has findings of a program that nobody has reviewed. EXT must not use them.
+
+Check all entries with `node check.js`.
+
 ## Crashes
 
 `crashes/` has one JSON file for each kind of crash. The tool `tools/crash-patterns` in EXT creates them from

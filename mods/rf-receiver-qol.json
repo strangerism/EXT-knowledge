@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "rf-receiver-qol",
+  "name": "RF Receiver Tasks QoL Patch",
+  "recognize": {
+    "pages": [
+      "https://www.moddb.com/mods/stalker-anomaly/addons/rf-receiver-tasks-qol-update"
+    ],
+    "files": [
+      "gamedata/scripts/cb_rf_patch_mcm.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "after",
+      "mod": "rf-receiver-tasks",
+      "status": "draft",
+      "why": "It is an edited copy of the original's script and texts. If it loads first, its changes are lost.",
+      "basis": [
+        {
+          "how": "files",
+          "date": "2026-12-25",
+          "text": "tb_rf_receiver_packages.script has 908 of the original's 924 lines, and 101 more."
+        }
+      ]
+    }
+  ]
+}

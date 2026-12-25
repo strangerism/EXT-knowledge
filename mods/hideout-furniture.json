@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "hideout-furniture",
+  "name": "Hideout Furniture",
+  "recognize": {
+    "pages": [
+      "https://www.moddb.com/mods/stalker-anomaly/addons/hideout-furniture-hf"
+    ],
+    "files": [
+      "gamedata/scripts/bind_hf_base.script"
+    ]
+  },
+  "facts": []
+}

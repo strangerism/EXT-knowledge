@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "hideout-gadgets",
+  "name": "Gadgets for Hideout Furniture",
+  "recognize": {
+    "pages": [
+      "https://github.com/DoktorDauerfeuer/Anomaly-hf-Gadgets-GAMMA-For-Hideout-Furniture"
+    ],
+    "files": [
+      "gamedata/scripts/bind_trading_computer.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "needs",
+      "mod": "hideout-furniture",
+      "status": "draft",
+      "why": "It adds furniture to Hideout Furniture.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "Its scripts build on a class from bind_hf_base.script, which only Hideout Furniture has, without checking that it is there."
+        }
+      ]
+    }
+  ]
+}

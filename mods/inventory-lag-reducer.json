@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "id": "inventory-lag-reducer",
+  "name": "Inventory Open Lag Reducer",
+  "recognize": {
+    "pages": [
+      "https://github.com/sea-ex/inventory-open-lag-reducer-for-gamma"
+    ],
+    "files": [
+      "gamedata/scripts/seax_sortingplus_opt_sort_by_kind.script"
+    ]
+  },
+  "facts": [
+    {
+      "kind": "needs",
+      "mod": "sorting-plus",
+      "status": "draft",
+      "why": "It speeds up the sorting of SortingPlus.",
+      "basis": [
+        {
+          "how": "code",
+          "date": "2026-12-25",
+          "text": "The first line of seax_sortingplus_opt_sort_by_kind.script reads zzz_rax_sortingplus_mcm without checking that it is there."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "mcm",
+  "name": "MCM (Mod Configuration Menu)",
+  "recognize": {
+    "pages": [
+      "https://www.moddb.com/mods/stalker-anomaly/addons/anomaly-mod-configuration-menu"
+    ],
+    "files": [
+      "gamedata/scripts/ui_mcm.script"
+    ]
+  },
+  "facts": []
+}
