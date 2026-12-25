@@ -1,9 +1,10 @@
 # EXT knowledge
 
 What is known about S.T.A.L.K.E.R. Anomaly and GAMMA mods: what they need, what clashes, and how crashes
-are fixed. It is meant for EXT, which does not read it yet.
+are fixed. EXT downloads `mods/` from
+the default branch, at most once a day. **What is pushed there reaches users**, so run `node check.js` first.
 
-The name and the licence are not decided, so this repository is not published.
+The licence is not decided yet.
 
 ## Mods
 
