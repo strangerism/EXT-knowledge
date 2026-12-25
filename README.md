@@ -4,7 +4,14 @@ What is known about S.T.A.L.K.E.R. Anomaly and GAMMA mods: what they need, what 
 are fixed. EXT downloads `mods/` from
 the default branch, at most once a day. **What is pushed there reaches users**, so run `node check.js` first.
 
-The licence is not decided yet.
+## Licence
+
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), see `LICENSE`. You may use and change the entries, also
+commercially, if you credit "EXT knowledge by strangerism and contributors", link to this repository and the licence, say
+what you changed, and share your version under the same licence. By proposing an entry, you agree to publish it under this
+licence.
+
+The mods belong to their authors. This repository contains facts about them, and none of their files.
 
 ## Mods
 
